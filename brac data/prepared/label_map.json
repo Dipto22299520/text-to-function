@@ -1,0 +1,22 @@
+{
+  "get_all_framework_agreement_no_by_item": 0,
+  "get_fa_item_count": 1,
+  "get_framework_agreement_with_brand_by_item": 2,
+  "get_purchase_order_info": 3,
+  "get_requisition_info": 4,
+  "get_requisition_info_with_initiator": 5,
+  "get_self_purchase_order_info": 6,
+  "get_self_requisition_info": 7,
+  "get_tender_info": 8,
+  "get_total_framework_agreement": 9,
+  "get_user_info": 10,
+  "none": 11,
+  "query_procurement_guideline": 12,
+  "query_table_of_authority": 13,
+  "rag_delete_file": 14,
+  "rag_get_stats": 15,
+  "rag_ingest_file": 16,
+  "rag_list_files": 17,
+  "rag_query": 18,
+  "web_search": 19
+}

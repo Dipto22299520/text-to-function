@@ -1,0 +1,1549 @@
+[
+  {
+    "user": "show me purchase orders under my name",
+    "target_function": "get_self_purchase_order_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "I have a question",
+    "target_function": "none",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "out_of_scope"
+  },
+  {
+    "user": "Let me lookup tender specifics thanks",
+    "target_function": "get_tender_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "I want to know who initiated PR",
+    "target_function": "get_requisition_info_with_initiator",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "excuse me, retrieve relevant specifics about, please",
+    "target_function": "rag_query",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "any suggestions",
+    "target_function": "none",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "out_of_scope"
+  },
+  {
+    "user": "get initiator details for requisition number",
+    "target_function": "get_requisition_info_with_initiator",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "Please total items in FA number thank you",
+    "target_function": "get_fa_item_count",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "Please get details of req asap",
+    "target_function": "get_requisition_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "upload and index this document",
+    "target_function": "rag_ingest_file",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "add a new file to the RAG collection",
+    "target_function": "rag_ingest_file",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "who made this req 8834 thing",
+    "target_function": "get_requisition_info_with_initiator",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hey, Could you show me tender information for PR? quickly",
+    "target_function": "get_tender_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "USD to BDT rate today",
+    "target_function": "web_search",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hey, what is the tender details for req? thank you",
+    "target_function": "get_tender_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "check purchase order 67890 for me",
+    "target_function": "get_purchase_order_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "show my designation and department",
+    "target_function": "get_user_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hey, Could you show online resources about? asap",
+    "target_function": "web_search",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "what is the difference between PO and PR",
+    "target_function": "none",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "out_of_scope"
+  },
+  {
+    "user": "take out this file",
+    "target_function": "rag_delete_file",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "what is my department",
+    "target_function": "get_user_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "Show me what are my latest requisitions thank you",
+    "target_function": "get_self_requisition_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "which documents are in the system",
+    "target_function": "rag_list_files",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "I need to search for the initiator contact information",
+    "target_function": "get_requisition_info_with_initiator",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "Can you tell me what brands are in the framework agreement?",
+    "target_function": "get_framework_agreement_with_brand_by_item",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "count all framework agreements",
+    "target_function": "get_total_framework_agreement",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "find in our files, it might not be a procurement rule",
+    "target_function": "rag_query",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "I changed my mind",
+    "target_function": "none",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "out_of_scope"
+  },
+  {
+    "user": "What about show me the item count for this FA number?",
+    "target_function": "get_fa_item_count",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "Let me look up data on the internet regarding please",
+    "target_function": "web_search",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "item printer er brand ar MOQ ki",
+    "target_function": "get_framework_agreement_with_brand_by_item",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "excuse me, Show me how many contracts exist",
+    "target_function": "get_total_framework_agreement",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "what is the status of req 77890, someone else submitted it",
+    "target_function": "get_requisition_info",
+    "arguments": {},
+    "is_hard_negative": true,
+    "source": "hard_confusion"
+  },
+  {
+    "user": "excuse me, Show me how many active FA numbers are there please",
+    "target_function": "get_total_framework_agreement",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "show me FA numbers for this product",
+    "target_function": "get_all_framework_agreement_no_by_item",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "advance payment policy procurement",
+    "target_function": "query_procurement_guideline",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hello, Help me lookup PO",
+    "target_function": "get_purchase_order_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "what does FA mean",
+    "target_function": "none",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "out_of_scope"
+  },
+  {
+    "user": "what is the size of our document store",
+    "target_function": "rag_get_stats",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "show me my stuff that I requested",
+    "target_function": "get_self_requisition_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "where do I click to make a PO",
+    "target_function": "none",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "out_of_scope"
+  },
+  {
+    "user": "anyone there",
+    "target_function": "none",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "out_of_scope"
+  },
+  {
+    "user": "POs I personally raised recently",
+    "target_function": "get_self_purchase_order_info",
+    "arguments": {},
+    "is_hard_negative": true,
+    "source": "hard_confusion"
+  },
+  {
+    "user": "what are my latest POs",
+    "target_function": "get_self_purchase_order_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "define framework agreement",
+    "target_function": "none",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "out_of_scope"
+  },
+  {
+    "user": "Let me retrieve relevant data about asap",
+    "target_function": "rag_query",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "excuse me, I would like to show my purchase records",
+    "target_function": "get_self_purchase_order_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hi, Let me lookup PR asap",
+    "target_function": "get_requisition_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "show me details of PO number",
+    "target_function": "get_purchase_order_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "count all active framework agreements",
+    "target_function": "get_total_framework_agreement",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "show my requisitions, I want to see what I submitted",
+    "target_function": "get_self_requisition_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "how many items are in FA? please",
+    "target_function": "get_fa_item_count",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "show me details about PR number? asap",
+    "target_function": "get_requisition_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "what is the total number of FAs in the system",
+    "target_function": "get_total_framework_agreement",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "meeting room book koro",
+    "target_function": "none",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "out_of_scope"
+  },
+  {
+    "user": "training on procurement system",
+    "target_function": "none",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "out_of_scope"
+  },
+  {
+    "user": "total number of FAs right now",
+    "target_function": "get_total_framework_agreement",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "Tell me what is the tender info for purchase request right now",
+    "target_function": "get_tender_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "find approval limits",
+    "target_function": "query_table_of_authority",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hey, Could you show me what are the procurement guidelines for? thank you",
+    "target_function": "query_procurement_guideline",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "add this to our RAG system",
+    "target_function": "rag_ingest_file",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "search the internet, not our internal docs",
+    "target_function": "web_search",
+    "arguments": {},
+    "is_hard_negative": true,
+    "source": "hard_confusion"
+  },
+  {
+    "user": "hi there",
+    "target_function": "none",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "out_of_scope"
+  },
+  {
+    "user": "has tender been issued for PR 88234",
+    "target_function": "get_tender_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "Could you show me how many products are under this FA? asap",
+    "target_function": "get_fa_item_count",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "explain what a purchase order is",
+    "target_function": "none",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "out_of_scope"
+  },
+  {
+    "user": "Help me lookup contracts by item code",
+    "target_function": "get_all_framework_agreement_no_by_item",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "how many items are in FA number 2024-001",
+    "target_function": "get_fa_item_count",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "give me stats on our internal files",
+    "target_function": "rag_get_stats",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hello, Show me what is the total count of FAs thanks",
+    "target_function": "get_total_framework_agreement",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "tender status for requisition 44321",
+    "target_function": "get_tender_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "I would like to lookup bid details right now",
+    "target_function": "get_tender_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "what do you think",
+    "target_function": "none",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "out_of_scope"
+  },
+  {
+    "user": "what vendor is on PO 30012",
+    "target_function": "get_purchase_order_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "lookup approval authority limits",
+    "target_function": "query_table_of_authority",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "can you check my PO number 44321 please",
+    "target_function": "get_purchase_order_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hi, I'm trying to search for web results for quickly",
+    "target_function": "web_search",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "I'm trying to lookup PO please",
+    "target_function": "get_purchase_order_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "remove this ingested file",
+    "target_function": "rag_delete_file",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "excuse me, Can you tell me display statistics for uploaded files?",
+    "target_function": "rag_get_stats",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "what time is lunch",
+    "target_function": "none",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "out_of_scope"
+  },
+  {
+    "user": "list everything I ordered this quarter",
+    "target_function": "get_self_purchase_order_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "approval limits from TOA specifically",
+    "target_function": "query_table_of_authority",
+    "arguments": {},
+    "is_hard_negative": true,
+    "source": "hard_confusion"
+  },
+  {
+    "user": "lookup guidelines about",
+    "target_function": "query_procurement_guideline",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "let me see my own req list",
+    "target_function": "get_self_requisition_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hi, I would like to show my purchase request history",
+    "target_function": "get_self_requisition_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "not internal docs, search the web for this",
+    "target_function": "web_search",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "procurement guideline for emergency purchase",
+    "target_function": "query_procurement_guideline",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "print this document",
+    "target_function": "none",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "out_of_scope"
+  },
+  {
+    "user": "find in company docs",
+    "target_function": "rag_query",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "approval limit for this amount",
+    "target_function": "query_table_of_authority",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "Can you get brands available for this product? thanks",
+    "target_function": "get_framework_agreement_with_brand_by_item",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "excuse me, I want to know what is my account data quickly",
+    "target_function": "get_user_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "Help me total commodities in FA asap",
+    "target_function": "get_fa_item_count",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "what does FA mean",
+    "target_function": "none",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "out_of_scope"
+  },
+  {
+    "user": "all my PRs status at once",
+    "target_function": "get_self_requisition_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "kemon acho",
+    "target_function": "none",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "out_of_scope"
+  },
+  {
+    "user": "what is MOQ",
+    "target_function": "none",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "out_of_scope"
+  },
+  {
+    "user": "show my requisition history",
+    "target_function": "get_self_requisition_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "what FA covers generator parts",
+    "target_function": "get_all_framework_agreement_no_by_item",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hey there, Can you search for details in uploaded files regarding? right now",
+    "target_function": "rag_query",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "excuse me, Can you show my PO number records? please",
+    "target_function": "get_self_purchase_order_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "display my staff information",
+    "target_function": "get_user_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "Tell me what contracts exist for material",
+    "target_function": "get_all_framework_agreement_no_by_item",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "total products under FA 77890",
+    "target_function": "get_fa_item_count",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "make a chart of our spending",
+    "target_function": "none",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "out_of_scope"
+  },
+  {
+    "user": "hi, I want to know show me who created requisition number asap",
+    "target_function": "get_requisition_info_with_initiator",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "lookup framework agreements by item code",
+    "target_function": "get_all_framework_agreement_no_by_item",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "thanks for the help",
+    "target_function": "none",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "out_of_scope"
+  },
+  {
+    "user": "hi, Can you tell me what is the approval authority for? quickly",
+    "target_function": "query_table_of_authority",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hey, what FAs exist for item code? now",
+    "target_function": "get_all_framework_agreement_no_by_item",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "who is behind requisition 71000",
+    "target_function": "get_requisition_info_with_initiator",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "not the req status, the tender status for req 44321",
+    "target_function": "get_tender_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "ki niyome direct procurement hoy",
+    "target_function": "query_procurement_guideline",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "show me information about requisition number",
+    "target_function": "get_requisition_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hi, I want to know who can approve this procurement right now",
+    "target_function": "query_table_of_authority",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "do we need approval for this",
+    "target_function": "none",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "out_of_scope"
+  },
+  {
+    "user": "Can you tell me show me details of PO number? now",
+    "target_function": "get_purchase_order_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "my team submitted PR 44321, what is its status",
+    "target_function": "get_requisition_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "Could you search for specifications and brands for commodity? now",
+    "target_function": "get_framework_agreement_with_brand_by_item",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "excuse me, Can you look up specifics on the internet regarding? now",
+    "target_function": "web_search",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "Can you lookup bid info? please",
+    "target_function": "get_tender_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hello, What about show me my recent purchase requests? now",
+    "target_function": "get_self_requisition_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "given FA 2024-001, what is its item count",
+    "target_function": "get_fa_item_count",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "What about show me details about the document collection? right now",
+    "target_function": "rag_get_stats",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "FA te item er brand list",
+    "target_function": "get_framework_agreement_with_brand_by_item",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "show all available documents",
+    "target_function": "rag_list_files",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "get info on PR 10045, it belongs to finance team",
+    "target_function": "get_requisition_info",
+    "arguments": {},
+    "is_hard_negative": true,
+    "source": "hard_confusion"
+  },
+  {
+    "user": "what is my signing authority",
+    "target_function": "query_table_of_authority",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "Can you tell me show me who created req? please",
+    "target_function": "get_requisition_info_with_initiator",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "ingest this doc plz",
+    "target_function": "rag_ingest_file",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "Show me display my user information now",
+    "target_function": "get_user_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "Help me get tender info details of requisition number right now",
+    "target_function": "get_tender_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "list all indexed files",
+    "target_function": "rag_list_files",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "go back",
+    "target_function": "none",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "out_of_scope"
+  },
+  {
+    "user": "kemon acho",
+    "target_function": "none",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "out_of_scope"
+  },
+  {
+    "user": "hey there, Could you lookup contracts by commodity code? quickly",
+    "target_function": "get_all_framework_agreement_no_by_item",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "Do you know list my recent PO history? please",
+    "target_function": "get_self_purchase_order_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "unstore this document",
+    "target_function": "rag_delete_file",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hey, I want to know show me specifics about req number",
+    "target_function": "get_requisition_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "brand and minimum order quantity for item code 5521 in FA",
+    "target_function": "get_framework_agreement_with_brand_by_item",
+    "arguments": {},
+    "is_hard_negative": true,
+    "source": "hard_confusion"
+  },
+  {
+    "user": "what contracts cover this item",
+    "target_function": "get_all_framework_agreement_no_by_item",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "approval limit lookup",
+    "target_function": "query_table_of_authority",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hey there, I need to lookup approval authority limits now",
+    "target_function": "query_table_of_authority",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hey there, total materials in contract, please asap",
+    "target_function": "get_fa_item_count",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "excuse me, Could you show me what brands are in the FA number? thanks",
+    "target_function": "get_framework_agreement_with_brand_by_item",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "Help me look up information on the internet regarding asap",
+    "target_function": "web_search",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "amar requisition gulo dekhao",
+    "target_function": "get_self_requisition_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hi, Tell me display my user specifics",
+    "target_function": "get_user_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "Can you tell me display my own orders?",
+    "target_function": "get_self_purchase_order_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "what does the internet say",
+    "target_function": "web_search",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hey there, I want to know how many products are under this FA thanks",
+    "target_function": "get_fa_item_count",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hey, I need to find brands available for this commodity thank you",
+    "target_function": "get_framework_agreement_with_brand_by_item",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "file list dekhao",
+    "target_function": "rag_list_files",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "What about what brands are in the FA number? right now",
+    "target_function": "get_framework_agreement_with_brand_by_item",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "show me my PO dashboard",
+    "target_function": "get_self_purchase_order_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "I created PO 9923, what is its status",
+    "target_function": "get_purchase_order_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "external web search for this topic",
+    "target_function": "web_search",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hey there, Let me find brands available for this product thank you",
+    "target_function": "get_framework_agreement_with_brand_by_item",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "procurement method rules, not who approves it",
+    "target_function": "query_procurement_guideline",
+    "arguments": {},
+    "is_hard_negative": true,
+    "source": "hard_confusion"
+  },
+  {
+    "user": "predict next month procurement needs",
+    "target_function": "none",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "out_of_scope"
+  },
+  {
+    "user": "PR 77890 er initiator ke",
+    "target_function": "get_requisition_info_with_initiator",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "the official procurement policy says what about this",
+    "target_function": "query_procurement_guideline",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "find FAs for this goods code",
+    "target_function": "get_all_framework_agreement_no_by_item",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hi, I would like to search for current facts",
+    "target_function": "web_search",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hey there, Could you get collection details and metrics?",
+    "target_function": "rag_get_stats",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "show system metrics for document store",
+    "target_function": "rag_get_stats",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "show me my recent requisitions",
+    "target_function": "get_self_requisition_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "what are the thresholds for direct procurement",
+    "target_function": "query_procurement_guideline",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "help",
+    "target_function": "none",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "out_of_scope"
+  },
+  {
+    "user": "hey there, I want to know show me all files in the collection",
+    "target_function": "rag_list_files",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "lookup requisition",
+    "target_function": "get_requisition_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hello, Please retrieve the initiator contact details asap",
+    "target_function": "get_requisition_info_with_initiator",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "what is a requisition",
+    "target_function": "none",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "out_of_scope"
+  },
+  {
+    "user": "I need to get information about order thanks",
+    "target_function": "get_purchase_order_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "who am I? quickly",
+    "target_function": "get_user_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "POs I made so far",
+    "target_function": "get_self_purchase_order_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hi, Can you get details in uploaded files regarding? please",
+    "target_function": "rag_query",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "excuse me, Let me search the knowledge base for please",
+    "target_function": "rag_query",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "what's in our knowledge base",
+    "target_function": "rag_list_files",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "what unit am I in",
+    "target_function": "get_user_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "get my employee details",
+    "target_function": "get_user_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "remove document from knowledge base",
+    "target_function": "rag_delete_file",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "excuse me, Do you know list the documents that have been uploaded? thank you",
+    "target_function": "rag_list_files",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "RAG stats please",
+    "target_function": "rag_get_stats",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "show me my profile",
+    "target_function": "get_user_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "delete this circular, it is outdated",
+    "target_function": "rag_delete_file",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hello, Can you retrieve relevant data",
+    "target_function": "rag_query",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hey, I would like to add a new file to the RAG collection thanks",
+    "target_function": "rag_ingest_file",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hello, Can you show supplier and amount for order? please",
+    "target_function": "get_purchase_order_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hey, I need to lookup PO number",
+    "target_function": "get_purchase_order_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "excuse me, I need to get brand details and MOQ for this material",
+    "target_function": "get_framework_agreement_with_brand_by_item",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "look up in TOA, not general company docs",
+    "target_function": "query_table_of_authority",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "I'm trying to search through ingested documents",
+    "target_function": "rag_query",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hi, I would like to delete an uploaded document asap",
+    "target_function": "rag_delete_file",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hi, I want to show agreements for this product",
+    "target_function": "get_all_framework_agreement_no_by_item",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "show knowledge base statistics",
+    "target_function": "rag_get_stats",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hello, What about show me the uploaded documents? right now",
+    "target_function": "rag_list_files",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "I need to search for the contact person for requisition number quickly",
+    "target_function": "get_requisition_info_with_initiator",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "total active framework agreements",
+    "target_function": "get_total_framework_agreement",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "excuse me, Do you know how many active contracts are there? now",
+    "target_function": "get_total_framework_agreement",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "excuse me, I'm trying to get bid details of purchase request number",
+    "target_function": "get_tender_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "total count of all framework agreements organization-wide",
+    "target_function": "get_total_framework_agreement",
+    "arguments": {},
+    "is_hard_negative": true,
+    "source": "hard_confusion"
+  },
+  {
+    "user": "Tell me show me my recent PRs please",
+    "target_function": "get_self_requisition_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "Show me what are my latest POs thanks",
+    "target_function": "get_self_purchase_order_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "upload and process this file",
+    "target_function": "rag_ingest_file",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "Help me search for data in uploaded files regarding please",
+    "target_function": "rag_query",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "excuse me, Can you tell me what framework agreements exist for item code? thank you",
+    "target_function": "get_all_framework_agreement_no_by_item",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "show me brands and MOQ for laptop in the FA",
+    "target_function": "get_framework_agreement_with_brand_by_item",
+    "arguments": {},
+    "is_hard_negative": true,
+    "source": "hard_confusion"
+  },
+  {
+    "user": "don't show me status, just who created requisition 77234",
+    "target_function": "get_requisition_info_with_initiator",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "send this to my manager",
+    "target_function": "none",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "out_of_scope"
+  },
+  {
+    "user": "hey, I want to remove this ingested file",
+    "target_function": "rag_delete_file",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hey there, What about how many items are in framework agreement?",
+    "target_function": "get_fa_item_count",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hi, Let me lookup purchase request asap",
+    "target_function": "get_requisition_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "list FA numbers for item printer, not brand details",
+    "target_function": "get_all_framework_agreement_no_by_item",
+    "arguments": {},
+    "is_hard_negative": true,
+    "source": "hard_confusion"
+  },
+  {
+    "user": "Show me display statistics for uploaded files",
+    "target_function": "rag_get_stats",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "hello, I need to retrieve eTender rules regarding quickly",
+    "target_function": "query_procurement_guideline",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "store this document for future queries",
+    "target_function": "rag_ingest_file",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "search uploaded files for safety guidelines",
+    "target_function": "rag_query",
+    "arguments": {},
+    "is_hard_negative": true,
+    "source": "hard_confusion"
+  },
+  {
+    "user": "excuse me, show me info about requisition number?",
+    "target_function": "get_requisition_info",
+    "arguments": {},
+    "is_hard_negative": false,
+    "source": "enhanced"
+  },
+  {
+    "user": "eTender threshold rule from procurement policy",
+    "target_function": "query_procurement_guideline",
+    "arguments": {},
+    "is_hard_negative": true,
+    "source": "hard_confusion"
+  }
+]
