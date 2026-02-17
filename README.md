@@ -200,7 +200,8 @@ This is a research project. For questions or collaboration:
 - **Email**: dipto.sumit@g.bracu.ac.bd
 - **GitHub**: [@Dipto22299520](https://github.com/Dipto22299520)
 
-## 📄 License
+## Link to model safetensors
+- **https://drive.google.com/drive/folders/1ho_OVn40qB3pzHlRuYa0VIPsgNkPqq0u**
 
 [Add your license here]
 
